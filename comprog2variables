@@ -1,0 +1,18 @@
+fullname = "Lauraine"
+age = 19
+height = 1.50  
+currently_working = False 
+
+
+
+print(f"Fullname: {fullname}")
+print(type(fullname))
+
+print(f"\nAge: {age}")
+print(type(age))
+
+print(f"\nHeight in meters: {height}")
+print(type(height))
+
+print(f"\nCurrently working? {currently_working}")
+print(type(currently_working))
